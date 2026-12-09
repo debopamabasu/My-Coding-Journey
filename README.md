@@ -141,6 +141,7 @@ LeetCode solutions
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/darcy5/My-Coding-Journey/tree/master/0102-binary-tree-level-order-traversal) |
+| [1971-find-if-path-exists-in-graph](https://github.com/debopamabasu/My-Coding-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -213,4 +214,16 @@ LeetCode solutions
 | ------- |
 | [0089-gray-code](https://github.com/debopamabasu/My-Coding-Journey/tree/master/0089-gray-code) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/debopamabasu/My-Coding-Journey/tree/master/0201-bitwise-and-of-numbers-range) |
+## Depth-First Search
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/debopamabasu/My-Coding-Journey/tree/master/1971-find-if-path-exists-in-graph) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/debopamabasu/My-Coding-Journey/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/debopamabasu/My-Coding-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
