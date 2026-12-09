@@ -6,9 +6,9 @@ public:
         //building the graph using unordered map
         unordered_map<int, vector<int>> mp;
 
-        for(vector<int>& edges: edges){
-            int u = edges[0];
-            int v = edges[1];
+        for(auto& e: edges){
+            int u = e[0];
+            int v = e[1];
 
             //bidirectional graph
             mp[u].push_back(v);
