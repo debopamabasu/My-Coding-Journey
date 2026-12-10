@@ -24,8 +24,8 @@ public:
 
             for(auto& V:mp[node]){
                 if(!visited[V]){
-                    q.push(V);
                     visited[V]=true;
+                    q.push(V);
                 }
             }
         }
